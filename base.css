@@ -1,6 +1,29 @@
 /* TESTING ONLY: more code coming soon */
 
-h2.sectionTitle
-{
-	color:red !important;
+/*
+Colors:
+Jellyfin Purple = #9f5fc4
+Jellyfin Mid = #617acd
+Jellyfin Blue = #1998d8
+Jellyfin Primary White = #ffffff
+*/
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
 }
+
+/* Makes images fade in over 1 second */
+div.cardBox, div.detailLogo, div.itemExternalLinks {
+    opacity: 0;
+    animation: fadeIn 0.75s ease-in-out forwards;
+}
+
+/* Makes Section Titles "Jellyfin Blue" */
+h2.sectionTitle {color:#1998d8 !important}
+
+/* Makes Items "Jellyfin White" */
+a.textActionButton {color:#ffffff !important}
+
+/* Makes Details Title "Jellyfin Purple" */
+div.nameContainer > h1 {color:#9f5fc4 !important}
